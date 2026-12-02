@@ -11,7 +11,7 @@ I also run BYTE KLUB, a developer community in Bangladesh where we share resourc
 - **Design:** Figma
 - **Everyday tools:** Git, Linux, Postman
 
-## Other
+## Misc
 
 Postman API Student Expert. Scholar in the Aspire Leaders Program (Harvard Business School). Completed a quantum computing program with The Coding School and Google Quantum AI.
 
