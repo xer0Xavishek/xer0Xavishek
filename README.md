@@ -17,6 +17,12 @@
 </picture>
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/map-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/map-light.svg">
+  <img src="assets/map-light.svg" width="100%" alt="How I work, a design cycle: Observe: Listening to learners, User research (learning), Surveys, interviews (learning); Define: Framing the problem, Wireframes in Figma, Prototyping; Build: Python, JavaScript, TypeScript, REST APIs, ML and NLP models; Evaluate: pandas, scikit-learn, Charts and data analysis, Usability testing (learning)">
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/toolbox-light.svg">
   <img src="assets/toolbox-light.svg" width="100%" alt="Toolbox: Languages: Python, JavaScript, TypeScript, SQL, Rust  (learning); Data, ML and NLP: pandas, NumPy, scikit-learn, NLTK, spaCy, Jupyter; Design and tools: Figma, Git, Linux, Postman, REST APIs. Learning: Machine learning  ·  DevOps  ·  UX research methods">
@@ -32,6 +38,18 @@
   <a href="https://github.com/xer0Xavishek/X-ploit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-x-ploit-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/proj-x-ploit-light.svg"><img src="assets/proj-x-ploit-light.svg" width="49%" alt="X-ploit"></picture></a>
   <a href="https://github.com/xer0Xavishek/QuantumComputingVisualization-"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-quantum-viz-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/proj-quantum-viz-light.svg"><img src="assets/proj-quantum-viz-light.svg" width="49%" alt="QuantumComputingVisualization-"></picture></a>
 </p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/telemetry-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/telemetry-light.svg">
+  <img src="assets/telemetry-light.svg" width="100%" alt="Telemetry unavailable">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/route-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/route-light.svg">
+  <img src="assets/route-light.svg" width="100%" alt="Route: BRAC University, BSc, Computer Science, Sep 2023 – present; Quantum program, The Coding School, Dec 2023 – Apr 2024; Aspire Leaders, Harvard Business School, Jan – Sep 2024; BYTE KLUB, Founder, Bangladesh, Apr 2024 – present">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/background-dark.svg">
