@@ -42,7 +42,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/telemetry-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/telemetry-light.svg">
-  <img src="assets/telemetry-light.svg" width="100%" alt="Telemetry, live from GitHub: 54 public repositories, 12 followers, 1 stars on original repos, 762 contributions in the last 12 months, active on 8 of the last 30 days.">
+  <img src="assets/telemetry-light.svg" width="100%" alt="Telemetry, live from GitHub: 54 public repositories, 12 followers, 2 stars on original repos, 760 contributions in the last 12 months, active on 11 of the last 30 days.">
 </picture>
 
 <picture>
